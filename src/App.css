@@ -1,0 +1,97 @@
+/* --- Estilos da HUD (Cole aqui o CSS que você já aprovou) --- */
+/* Certifique-se de que App.css ou index.css tem estes estilos */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7f6; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.game {
+    display: flex;
+    flex-direction: row;
+    background-color: #ffffff; 
+    border-radius: 12px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); 
+    padding: 30px;
+}
+
+.status {
+    margin-bottom: 20px;
+    font-weight: 700; 
+    font-size: 1.2em;
+    color: #333;
+    text-align: center; 
+}
+
+.game-board {
+    margin-right: 40px;
+}
+
+.board-row {
+    display: flex;
+}
+
+.square {
+    width: 80px; 
+    height: 80px; 
+    background: #e9ecef; 
+    border: none; 
+    border-radius: 8px; 
+    margin: 4px; 
+    font-size: 36px; 
+    font-weight: 900; 
+    line-height: 80px;
+    cursor: pointer;
+    transition: background-color 0.2s, box-shadow 0.2s;
+    color: #495057; 
+}
+
+.square:hover:not(:disabled) {
+    background-color: #dee2e6; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.square:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.5); 
+}
+
+.game-info {
+    padding: 10px;
+    background-color: #f8f9fa; 
+    border-radius: 8px;
+    width: 200px; 
+}
+
+.game-info ol {
+    padding-left: 0;
+    list-style: none; 
+}
+
+.game-info li {
+    margin-bottom: 8px;
+}
+
+.game-info button {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    background-color: #007bff; 
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.game-info button:hover {
+    background-color: #0056b3;
+}
+
+.game-info button:active {
+    transform: translateY(1px); 
+}
